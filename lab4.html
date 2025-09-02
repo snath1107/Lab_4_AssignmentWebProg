@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Complex Registration Form</title>
+    <style>
+    
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            margin: 20px auto;
+            border: 5px solid #485faa;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+            border: 5px solid #1895bb;
+        }
+        th {
+            text-align: center;
+            background-color: #3295e6;
+        }
+   
+        legend {
+            font-weight: bold;
+            padding: 0 10px;
+        }
+        iframe {
+            width: 80%;
+            height: 200px;
+            border: 5px solid #0c76a7;
+            margin: 20px auto;
+            display: block;
+        }
+        .center-buttons {
+        
+            text-align: center;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body style="background-color: #acbcd4;">
+
+    <h1 style="text-align: center;">Complex Registration Form</h1>
+
+    <form action="#" method="post">
+        <table>
+            <thead>
+                <tr>
+                    <th colspan="2"><b>Personal Details</b> </th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><label for="firstName">First Name:</label></td>
+                    <td><input type="text" id="firstName" name="firstName" placeholder="Enter your firstname" required></td>
+                </tr>
+                <tr>
+                    <td><label for="lastName">Last Name:</label></td>
+                    <td><input type="text" id="lastName" name="lastName" placeholder="Enter your lastname" required></td>
+                </tr>
+                <tr>
+                    <td><label for="email">Email:</label></td>
+                    <td><input type="email" id="email" name="email" placeholder="Enter your email id" required></td>
+                </tr>
+                <tr>
+                    <td><label for="phone">Phone Number:</label></td>
+                    <td><input type="tel" id="phone" name="phone" pattern="[0-9]{10}" title="Phone number must be 10 digits" placeholder="Enter mobile number"></td>
+                </tr>
+            </tbody>
+
+            <thead>
+                <tr>
+                    <th colspan="2">Account Details</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><label for="username">Username:</label></td>
+                    <td><input type="text" id="username" name="username" placeholder="25MCF" required pattern="[a-zA-Z0-9]{5,15}" title="Username must be 5-15 alphanumeric characters"></td>
+                </tr>
+                <tr>
+                    <td><label for="password">Password:</label></td>
+                    <td><input type="password" id="password" name="password" placeholder="Enter your password
+                        " required pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[!@#$%^&*]).{8,}" title="Must contain at least one number, one uppercase and lowercase letter, one special character, and at least 8 characters"></td>
+                </tr>
+                <tr>
+                    <td><label for="confirmPassword">Confirm Password:</label></td>
+                    <td><input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm your password" required></td>
+                </tr>
+            </tbody>
+
+            <thead>
+                <tr>
+                    <th colspan="2">Address</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><label for="address1">Address Line 1:</label></td>
+                    <td><input type="text" id="address1" name="address1" placeholder="Enter AddressLine1" required></td>
+                </tr>
+                <tr>
+                    <td><label for="address2">Address Line 2:</label></td>
+                    <td><input type="text" id="address2" name="address2"  placeholder="Enter AddressLine2"></td>
+                </tr>
+                <tr>
+                    <td><label for="city">City:</label></td>
+                    <td><input type="text" id="city" name="city" placeholder="Enter your city" required></td>
+                </tr>
+                <tr>
+                    <td><label for="state">State:</label></td>
+                    <td>
+                        <select id="state" name="state" required>
+                            <option value="">Select State</option>
+                            <option value="WA">Warangal</option>
+                            <option value="HYD">Hyderabad</option>
+                            <option value="SC">Secundarabad</option>
+                        
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="zipCode">ZIP Code:</label></td>
+                    <td><input type="text" id="zipCode" name="zipCode" placeholder="Enter area code" required pattern="[0-9]{5}" title="ZIP Code must be 5 digits"></td>
+                </tr>
+            </tbody>
+
+            <thead>
+                <tr>
+                    <th colspan="2">Preferences</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Gender:</td>
+                    <td>
+                        <input type="radio" id="male" name="gender" value="male" required>
+                        <label for="male">Male</label>
+                        <input type="radio" id="female" name="gender" value="female">
+                        <label for="female">Female</label>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="newsletter" value="Yes">Subscribe to Newsletter:</label></td>
+                    <td><input type="checkbox" id="newsletter" value="yes" name="newsletter">
+                    <p>Yes,I'm interested in receiving emails from Newsletter</p></td>
+                </tr>
+                <tr>
+                    <td><label for="bio">Short Bio:</label></td>
+                    <td><textarea id="bio" name="bio" maxlength="200" rows="4" cols="30" placeholder="Tell us About Yourself.... "></textarea></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div style="text-align: center; margin-bottom: 10px;">
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I agree to the Terms and Conditions</label>
+        </div>
+
+        <iframe srcdoc=" <p>Welcome to our registration service. By registering, you agree to abide by the following terms and conditions:</p>
+            <ul>
+                <li>All information provided must be accurate and truthful.</li>
+                <li>You are responsible for maintaining the confidentiality of your account details.</li>
+                <li>We reserve the right to modify these terms at any time.</li>
+                <li>Your data will be handled in accordance with our privacy policy.</li>
+            </ul>
+            <p>Please read carefully before proceeding.</p>">
+            
+        </iframe>
+
+        <div class="center-buttons">
+            <input type="submit" value="Register">
+            <input type="reset" value="Reset">
+        </div>
+    </form>
+
+</body>
+</html>
